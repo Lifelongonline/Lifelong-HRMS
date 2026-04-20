@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-06-09 18:24:45.830876",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "column_break_xcbf",
+  "schedular_time",
+  "section_break_pwqf",
+  "ip",
+  "username",
+  "column_break_fk2m",
+  "port_no",
+  "password",
+  "section_break_dblp",
+  "essl_settings_detail"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "section_break_pwqf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ip",
+   "fieldtype": "Data",
+   "label": "IP"
+  },
+  {
+   "fieldname": "username",
+   "fieldtype": "Data",
+   "label": "Username"
+  },
+  {
+   "fieldname": "column_break_fk2m",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "port_no",
+   "fieldtype": "Data",
+   "label": "Port No"
+  },
+  {
+   "fieldname": "password",
+   "fieldtype": "Data",
+   "label": "Password"
+  },
+  {
+   "fieldname": "section_break_dblp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "essl_settings_detail",
+   "fieldtype": "Table",
+   "label": "ESSL Settings Detail",
+   "options": "ESSL Settings Detail"
+  },
+  {
+   "description": "Please enter time in minutes only",
+   "fieldname": "schedular_time",
+   "fieldtype": "Int",
+   "label": "Schedular Time"
+  },
+  {
+   "fieldname": "column_break_xcbf",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-06-17 16:58:00.691919",
+ "modified_by": "Administrator",
+ "module": "Lifelong HRMS",
+ "name": "ESSL Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,64 @@
+{
+    "Attendance Request": [
+        {
+            "label": "Type",
+            "fieldname": "type",
+            "insert_after": "reason",
+            "fieldtype": "Select",
+            "options": "\nOn Field - Sales\nFactory Visit\nWarehouse Visit\nVendor Meeting\nOut On Event",
+            "depends_on": "eval:doc.reason == 'On Duty'",
+            "in_list_view": 1,
+            "translatable": 1
+        },
+        {
+            "module": "HR",
+            "label": "Approver",
+            "fieldname": "approver",
+            "insert_after": "department",
+            "fieldtype": "Data",
+            "options": "Email",
+            "fetch_from": "employee.attendance_request_approver",
+            "read_only": 1,
+            "in_list_view": 1,
+            "in_preview": 1,
+            "translatable": 1
+        },
+        {
+            "label": "Shift",
+            "fieldname": "custom_shift",
+            "insert_after": "employee_name",
+            "fieldtype": "Data",
+            "read_only": 1,
+            "translatable": 1
+        },
+        {
+            "label": "First Half Day",
+            "fieldname": "custom_first_half_",
+            "insert_after": "half_day",
+            "fieldtype": "Check"
+        },
+        {
+            "label": "Second Half Day",
+            "fieldname": "custom_second_half",
+            "insert_after": "custom_first_half_",
+            "fieldtype": "Check"
+        },
+        {
+            "label": "Attendance Request Type",
+            "fieldname": "attendance_request_type",
+            "insert_after": "company",
+            "fieldtype": "Link",
+            "options": "Attendance Request Type"
+        }
+    ]    
+}
+
+
+
+
+
+
+
+
+
+

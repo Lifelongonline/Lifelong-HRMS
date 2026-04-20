@@ -1,0 +1,11 @@
+{
+    "Appraisal Template": [
+        {
+            "label": "Replicate",
+            "fieldname": "custom_replicate",
+            "fieldtype": "Check",
+            "insert_after": "goals",
+            "default": "1"
+        }
+    ]
+}

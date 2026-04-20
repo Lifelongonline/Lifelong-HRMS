@@ -1,0 +1,31 @@
+{
+    "Expense Claim Type": [
+        {
+            "fieldname": "calculate_checkbox",
+            "label": "Calculate Checkbox",
+            "fieldtype": "Check",
+            "insert_after": "description"
+        },
+        {
+            "fieldname": "is_vehicle",
+            "label": "Is Vehicle",
+            "fieldtype": "Check",
+            "insert_after": "calculate_checkbox"
+        },
+        {
+            "fieldname": "rate",
+            "label": "Rate",
+            "fieldtype": "Currency",
+            "insert_after": "is_vehicle"
+            
+        },
+        {
+            "fieldname": "limit",
+            "label": "Limit",
+            "fieldtype": "Currency",
+            "insert_after": "rate"
+            
+        }
+    ]
+}
+

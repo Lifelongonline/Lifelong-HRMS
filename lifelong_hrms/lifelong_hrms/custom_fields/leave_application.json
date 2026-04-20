@@ -1,0 +1,50 @@
+{
+    "Leave Application": [
+        {
+            "label": "My Day Leave Type",
+            "fieldname": "custom_my_day_leave_type",
+            "insert_after": "leave_type",
+            "fieldtype": "Select",
+            "options": "Birthday\nWedding Anniversary",
+            "depends_on": "eval:doc.leave_type == 'My Day'",
+            "mandatory_depends_on": "eval:doc.leave_type == 'My Day'"
+        },
+        {
+            "label": "Bereavement Leave",
+            "fieldname": "custom_bereavement_leave",
+            "insert_after": "custom_my_day_leave_type",
+            "fieldtype": "Select",
+            "options": "\nParents\nGrandparents\nSiblings\nSpouses\nChildren\nIn-Laws",
+            "depends_on": "eval:doc.leave_type ==\"Bereavement Leave\"",
+            "mandatory_depends_on": "eval:doc.leave_type ==\"Bereavement Leave\""
+        },
+        {
+            "label": "Shift",
+            "fieldname": "custom_shift",
+            "insert_after": "employee_name",
+            "fieldtype": "Data",
+            "read_only": 1,
+            "translatable": 1
+        },
+        {
+            "label": "First Half Day",
+            "fieldname": "custom_first_half",
+            "insert_after": "half_day",
+            "fieldtype": "Check"
+        },
+        {
+            "label": "Second Half Day",
+            "fieldname": "custom_second_half",
+            "insert_after": "custom_first_half",
+            "fieldtype": "Check"
+        },
+        {
+            "label": "Submit Time",
+            "fieldname": "custom_submit_time",
+            "insert_after": "color",
+            "fieldtype": "Datetime",
+            "hidden": 1,
+            "module": "Lifelong HRMS"
+        }
+    ]
+}

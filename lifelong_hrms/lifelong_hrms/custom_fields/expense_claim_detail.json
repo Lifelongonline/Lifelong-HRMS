@@ -1,0 +1,50 @@
+{
+    "Expense Claim Detail": [
+        {
+            "fieldname": "vehicle",
+            "label": "Vehicle",
+            "fieldtype": "Data",
+            "insert_after": "expense_type"
+        },
+        {
+            "fieldname": "city",
+            "label": "City",
+            "fieldtype": "Link",
+            "options": "Custom City",
+            "insert_after": "description",
+            "reqd":"1"
+        },
+        {
+            "fieldname": "tier",
+            "label": "Tier",
+            "fieldtype": "Link",
+            "options": "City Type",
+            "insert_after": "city",
+            "read_only":"1"
+        },
+        {
+            "fieldname": "rate",
+            "label": "Rate",
+            "fieldtype": "Data",
+            "insert_after": "expense_date",
+            "fetch_from": "expense_type.rate",
+            "read_only":"1"
+        },
+        {
+            "fieldname": "distance_in_km",
+            "label": "Distance in KM",
+            "fieldtype": "Data",
+            "insert_after": "rate"
+        },
+        {
+            "fieldname": "calculate_checkbox",
+            "label": "Calculate Checkbox",
+            "fieldtype": "Check",
+            "insert_after": "rate",
+            "read_only":"1",
+            "fetch_from": "expense_type.calculate_checkbox"
+        }
+
+    ]
+}
+

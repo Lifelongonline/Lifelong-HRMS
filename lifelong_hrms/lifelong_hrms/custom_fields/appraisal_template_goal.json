@@ -1,0 +1,10 @@
+{
+    "Appraisal Template Goal": [
+        {
+            "label": "Description",
+            "fieldname": "custom_description",
+            "fieldtype": "Text",
+            "insert_after": "per_weightage"
+        }
+    ]
+}

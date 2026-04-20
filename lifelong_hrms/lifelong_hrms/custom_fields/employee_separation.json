@@ -1,0 +1,20 @@
+{
+    "Employee Separation": [
+        {
+            "label": "Exit Interview",
+            "fieldname": "exit_interview_link",
+            "insert_after": "boarding_begins_on",
+            "fieldtype": "Link",
+            "options": "Exit Interview",
+            "read_only": 1
+        },
+        {
+            "label": "Employee Resignations",
+            "fieldname": "custom_employee_resignation",
+            "insert_after": "exit_interview",
+            "fieldtype": "Link",
+            "options": "Employee Resignation",
+            "hidden": 1
+        }
+    ]
+}

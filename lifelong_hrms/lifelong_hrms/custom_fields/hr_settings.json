@@ -1,0 +1,105 @@
+{
+    "HR Settings": [
+        {
+            "fieldname": "validate_expense_purpose",
+            "label": "Validate Expense Purpose in Week Off",
+            "fieldtype": "Check",
+            "insert_after": "auto_leave_encashment"
+        },
+        {
+            "fieldname": "attendance_request_type_threshold_based_on",
+            "label": "Attendance Request Type Threshold Based On",
+            "fieldtype": "Select",
+            "options": "\nWeekly\nMonthly\nYearly",
+            "insert_after": "retirement_age"
+        },
+        {
+            "fieldname": "deviation_percent",
+            "label": "Deviation %",
+            "fieldtype": "Percent",
+            "insert_after": "allow_geolocation_tracking"
+        },
+        {
+            "fieldname": "custom_epf_settings_section",
+            "label": "Employee Performance Feedback Settings",
+            "fieldtype": "Section Break",
+            "insert_after": "unlink_payment_on_cancellation_of_employee_advance"
+        },
+        {
+            "fieldname": "custom_role_to_create_epf",
+            "label": "Role allowed to create Employee Performance Feedback",
+            "fieldtype": "Link",
+            "options": "Role",
+            "insert_after": "custom_epf_settings_section"
+        },
+        {
+            "fieldname": "custom_leave_request_approval",
+            "label": "Leave Request Approval",
+            "fieldtype": "Table",
+            "options": "Attendance Scheduler",
+            "insert_after": "custom_auto_leave_approval",
+            "module": "Lifelong HRMS"
+        },
+        {
+            "fieldname": "custom_auto_leave_approval",
+            "label": "Auto Leave Approval",
+            "fieldtype": "Section Break",
+            "insert_after": "validate_expense_purpose"
+        },
+        {
+            "fieldname": "custom_allow_edit_posting_date_on_submit",
+            "label": "Allow Edit Posting Date on Submit",
+            "fieldtype": "Check",
+            "insert_after": "auto_leave_encashment"
+        },
+        {
+            "fieldname": "custom_enable_multiple_kra_templates",
+            "label": "Enable Multiple KRA Templates",
+            "fieldtype": "Check",
+            "insert_after": "standard_working_hours",
+            "module": "Lifelong HRMS"
+        },
+        {
+            "fieldname": "custom_enable_auto_appraisal",
+            "label": "Enable Auto Appraisal",
+            "fieldtype": "Check",
+            "insert_after": "custom_enable_multiple_kra_templates",
+            "module": "Lifelong HRMS"
+        },
+        {
+            "fieldname": "custom_appraisal_restriction_days",
+            "label": "Appraisal Restriction Days",
+            "fieldtype": "Int",
+            "insert_after": "attendance_request_type_threshold_based_on",
+            "module": "Lifelong HRMS",
+            "description": "Number of days to be added to the appraisal starting date to determine the restricted date."
+        },
+        {
+            "fieldname": "appraisal_settings_section",
+            "label": "Appraisal Settings",
+            "fieldtype": "Section Break",
+            "insert_after": "custom_role_to_create_epf"
+        },
+        {
+            "fieldname": "role_allowed_to_edit_final_rating",
+            "label": "Role Allowed Edit Final Rating in Appraisal",
+            "fieldtype": "Table MultiSelect",
+            "options": "Has Role",
+            "insert_after": "appraisal_settings_section"
+        },
+        {
+            "fieldname": "custom_section",
+            "fieldtype": "Section Break",
+            "insert_after": "custom_role_to_create_epf",
+            "module": "Lifelong HRMS"
+        },
+        {
+            "fieldname": "role_to_skip_access",
+            "label": "Role to Skip Access",
+            "fieldtype": "Table MultiSelect",
+            "options": "Role to Skip Access",
+            "insert_after": "custom_section",
+            "module": "Lifelong HRMS"
+        }
+    ]
+}

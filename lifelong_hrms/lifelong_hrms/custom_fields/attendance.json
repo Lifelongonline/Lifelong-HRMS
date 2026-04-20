@@ -1,0 +1,32 @@
+{
+    "Attendance": [
+        {
+            "label": "Request Status",
+            "fieldname": "request_status",
+            "insert_after": "status",
+            "fieldtype": "Read Only",
+            "fetch_from": "attendance_request.reason",
+            "in_list_view": 1
+        },
+        {
+            "label": "Type",
+            "fieldname": "type",
+            "insert_after": "request_status",
+            "fieldtype": "Read Only",
+            "fetch_from": "attendance_request.type",
+            "in_list_view": 1
+        },
+        {
+            "label": "First Half",
+            "fieldname": "custom_first_half",
+            "insert_after": "early_exit",
+            "fieldtype": "Check"
+        },
+        {
+            "label": "Second Half",
+            "fieldname": "custom_second_half",
+            "insert_after": "custom_first_half",
+            "fieldtype": "Check"
+        }
+    ]
+}

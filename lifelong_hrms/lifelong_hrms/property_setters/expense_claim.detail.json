@@ -1,0 +1,25 @@
+{
+    "Expense Claim Detail": [
+        {
+            "doctype": "Expense Claim Detail",
+            "fieldname": "amount",
+            "property": "read_only_depends_on",
+            "property_type": "Text",
+            "value": "eval:doc.calculate_checkbox == 1"
+        },
+        {
+            "doctype": "Expense Claim Detail",
+            "fieldname": "sanctioned_amount",
+            "property": "read_only_depends_on",
+            "property_type": "Text",
+            "value": "eval:doc.calculate_checkbox == 1"
+        },
+        {
+            "doctype": "Expense Claim Detail",
+            "fieldname": "distance_in_km",
+            "property": "mandatory_depends_on",
+            "property_type": "Data",
+            "value": "eval:doc.calculate_checkbox == 1"
+        }
+    ]
+}

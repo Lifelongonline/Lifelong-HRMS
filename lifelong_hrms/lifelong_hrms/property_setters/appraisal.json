@@ -1,0 +1,18 @@
+{
+    "Appraisal" : [
+        {
+            "doctype": "Appraisal",
+            "fieldname": "self_score",
+            "property": "precision",
+            "property_type": "Select",
+            "value": "0"
+        },
+        {
+            "doctype": "Appraisal",
+            "fieldname": "final_score",
+            "property": "precision",
+            "property_type": "Select",
+            "value": "0"
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "Employee Boarding Activity": [
+        {
+            "label": "Attachment",
+            "fieldname": "attachment",
+            "insert_after": "duration",
+            "fieldtype": "Attach"
+        },
+        {
+            "is_system_generated": 1,
+            "label": "Task Status",
+            "fieldname": "task_status",
+            "insert_after": "task",
+            "fieldtype": "Data",
+            "read_only": 1,
+            "translatable": 1
+        },
+        {
+            "is_system_generated": 1,
+            "label": "Task Description",
+            "fieldname": "task_description",
+            "insert_after": "task_status",
+            "fieldtype": "Small Text",
+            "read_only": 1,
+            "translatable": 1
+        }
+    ]
+    
+}

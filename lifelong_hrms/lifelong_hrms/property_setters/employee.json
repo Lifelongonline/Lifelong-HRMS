@@ -1,0 +1,18 @@
+{
+    "Employee" : [
+        {
+            "doctype": "Employee",
+            "fieldname": "create_user_permission",
+            "property": "default",
+            "property_type": "Text",
+            "value": "0"
+        },
+        {
+            "doctype": "Employee",
+            "fieldname": "user_id",
+            "property": "mandatory_depends_on",
+            "property_type": "Data",
+            "value": "eval: doc.status == 'Active';"
+        }
+    ]
+}

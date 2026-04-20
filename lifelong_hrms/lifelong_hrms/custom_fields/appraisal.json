@@ -1,0 +1,12 @@
+{
+    "Appraisal": [
+        {
+            "fieldname": "custom_final_rating",
+            "label": "Final Rating",
+            "fieldtype": "Float",
+            "read_only": 1,
+            "hidden": 1,
+            "insert_after": "total_score"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "Appraisal KRA": [
+        {
+            "label": "Description",
+            "fieldname": "custom_description",
+            "fieldtype": "Text",
+            "insert_after": "goal_score"
+        }
+    ]
+}

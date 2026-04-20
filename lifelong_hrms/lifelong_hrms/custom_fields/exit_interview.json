@@ -1,0 +1,12 @@
+{
+    "Exit Interview": [
+        {
+            "fieldname": "employee_resignation",
+            "label": "Employee Resignation",
+            "fieldtype": "Link",
+            "options": "Employee Resignation",
+            "read_only": 1,
+            "insert_after": "email"
+        }
+    ]
+}

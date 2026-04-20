@@ -1,0 +1,88 @@
+{
+    "Attendance": [
+        {
+            "doctype": "Attendance",
+            "fieldname": null,
+            "property": "field_order",
+            "value": "[\"attendance_details\", \"naming_series\", \"employee\", \"employee_name\", \"working_hours\", \"status\", \"request_status\", \"type\", \"leave_type\", \"leave_application\", \"column_break0\", \"attendance_date\", \"company\", \"department\", \"attendance_request\", \"details_section\", \"shift\", \"in_time\", \"out_time\", \"column_break_18\", \"late_entry\", \"early_exit\", null, null, \"amended_from\"]",
+            "property_type": "field_order"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "naming_series",
+            "property": "options",
+            "value": "HR-ATT-.YYYY.-",
+            "property_type": "options"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "type",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "request_status",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "department",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "attendance_date",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "status",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "employee_name",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "attendance_request",
+            "property": "in_list_view",
+            "value": "0",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "company",
+            "property": "in_list_view",
+            "value": "0",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "leave_application",
+            "property": "in_list_view",
+            "value": "0",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Attendance",
+            "fieldname": "leave_type",
+            "property": "in_list_view",
+            "value": "0",
+            "property_type": "in_list_view"
+        }
+    ]
+}

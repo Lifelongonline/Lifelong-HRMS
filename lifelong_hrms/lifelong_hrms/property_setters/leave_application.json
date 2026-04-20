@@ -1,0 +1,81 @@
+{
+    "Leave Application": [
+        {
+            "doctype": "Leave Application",
+            "fieldname": "employee",
+            "property": "read_only_depends_on",
+            "property_type": "Text",
+            "value": " eval: !(frappe.user.has_role('System Manager') || frappe.user.has_role('HR Manager')) "
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": null,
+            "property": "field_order",
+            "value": "[\"workflow_state\", \"naming_series\", \"employee\", \"employee_name\", \"custom_shift\", \"column_break_4\", \"leave_type\", \"custom_my_day_leave_type\", \"custom_bereavement_leave\", \"company\", \"department\", \"section_break_5\", \"from_date\", \"to_date\", \"half_day\", \"custom_first_half\", \"custom_second_half\", \"half_day_date\", \"total_leave_days\", \"column_break1\", \"description\", \"leave_balance\", \"section_break_7\", \"leave_approver\", \"leave_approver_name\", \"follow_via_email\", \"column_break_18\", \"posting_date\", \"status\", \"sb_other_details\", \"salary_slip\", \"color\", \"column_break_17\", \"letter_head\", \"amended_from\"]",
+            "property_type": "field_order"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "naming_series",
+            "property": "options",
+            "value": "HR-LAP-.YYYY.-",
+            "property_type": "options"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "to_date",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "total_leave_days",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "from_date",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "leave_type",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "employee_name",
+            "property": "in_list_view",
+            "value": "1",
+            "property_type": "in_list_view"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "letter_head",
+            "property": "hidden",
+            "value": "1",
+            "property_type": "hidden"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "color",
+            "property": "hidden",
+            "value": "1",
+            "property_type": "hidden"
+        },
+        {
+            "doctype": "Leave Application",
+            "fieldname": "salary_slip",
+            "property": "hidden",
+            "value": "1",
+            "property_type": "hidden"
+        }
+    ]
+}

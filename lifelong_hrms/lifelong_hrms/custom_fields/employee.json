@@ -1,0 +1,24 @@
+{
+    "Employee": [
+        {
+            "fieldname": "custom_location",
+            "fieldtype": "Link",
+            "insert_after": "Branch",
+            "label": "Location",
+            "options": "Location"
+        },
+        {
+            "fieldname": "geo_location",
+            "fieldtype": "Tab Break",
+            "insert_after": "relation",
+            "label": "Geo Location"
+        },
+        {
+            "fieldname": "allowed_locations",
+            "fieldtype": "Table",
+            "insert_after": "geo_location",
+            "label": "Allowed Locations",
+            "options": "Employee Geo Location"
+        }
+    ]
+}
